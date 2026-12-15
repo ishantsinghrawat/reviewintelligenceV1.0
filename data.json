@@ -1,6 +1,6 @@
 {
   "analysis_version": "2.1",
-  "generated_at": "2026-12-08T01:26:22",
+  "generated_at": "2026-12-15T09:36:56",
   "data_mode": "demo",
   "source_file": "sample_reviews.csv",
   "operational_intelligence": {
@@ -298,11 +298,11 @@
             "reviews": 2
           },
           {
-            "category": "Ambience",
+            "category": "Food Quality",
             "reviews": 1
           },
           {
-            "category": "Food Quality",
+            "category": "Ambience",
             "reviews": 1
           }
         ],
@@ -324,11 +324,11 @@
             "reviews": 1
           },
           {
-            "category": "Cleanliness",
+            "category": "Food Quality",
             "reviews": 1
           },
           {
-            "category": "Food Quality",
+            "category": "Cleanliness",
             "reviews": 1
           }
         ],
@@ -349,11 +349,11 @@
             "reviews": 1
           },
           {
-            "category": "Service",
+            "category": "Menu Availability",
             "reviews": 1
           },
           {
-            "category": "Menu Availability",
+            "category": "Service",
             "reviews": 1
           }
         ],
@@ -368,11 +368,11 @@
         "average_rating": 2.0,
         "top_negative_issues": [
           {
-            "category": "Ambience",
+            "category": "Taste",
             "reviews": 1
           },
           {
-            "category": "Taste",
+            "category": "Ambience",
             "reviews": 1
           },
           {
